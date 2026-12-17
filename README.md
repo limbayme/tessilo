@@ -1,6 +1,7 @@
 # Tessilo
 
-> 最新素材与定价：见 [`product-assets/`](product-assets)（按 SKU 存放商品图）与 [`PRICING.md`](PRICING.md)（按 SKU 的价格表）。更新日期 **2026-10-24**。
+> 最新素材与定价：见 [`product-assets/`](product-assets)（按 SKU 存放商品图）与 [`PRICING.md`](PRICING.md)（按 SKU 的价格表）。更新日期 **2026-12-17**。
+> 本次最新素材：[`product-assets/2026-12-17-KLM压缩家具/`](product-assets/2026-12-17-KLM压缩家具/)、[`product-assets/2026-12-17-园墅佳美/`](product-assets/2026-12-17-园墅佳美/)、[`product-assets/2026-12-17-W3975新产品/`](product-assets/2026-12-17-W3975新产品/)；最新定价 Excel：[`contents/KLM压缩家具_Shopify定价表_20261217.xlsx`](contents/KLM压缩家具_Shopify定价表_20261217.xlsx)、[`contents/园墅佳美_Shopify定价表_20261217.xlsx`](contents/园墅佳美_Shopify定价表_20261217.xlsx)。
 
 Tessilo is a responsive B2B furniture independent site built from the Figma design system. It targets Cloudflare Workers deployment through Vinext and Wrangler.
 
@@ -98,7 +99,7 @@ INQUIRY_FROM=Tessilo <quotes@your-verified-domain.com>
 
 ## Product assets & pricing（最新更新）
 
-**更新日期：2026-10-24**
+**更新日期：2026-12-17**（上一批次：2026-10-24）
 
 | 项目 | 位置 | 说明 |
 |---|---|---|
@@ -107,6 +108,28 @@ INQUIRY_FROM=Tessilo <quotes@your-verified-domain.com>
 | 在线预览副本（选读） | [`contents/Tessilo_沙发定价表_精简版_20261024.xlsx`](contents/Tessilo_沙发定价表_精简版_20261024.xlsx)（18 KB）、[`contents/PRICING_20261024.csv`](contents/PRICING_20261024.csv)（17 KB） | 仅为解决「GitHub 打不开 90 MB 文件」而生成的副本，数值与原始表一致，不替代原始文件 |
 | 定价文档 | [`PRICING.md`](PRICING.md) | 按 SKU 同步零售价、成本、自提与备注 |
 | 素材来源 | 本地 `商品素材.zip`（156 MB，已解压为单图入库；压缩包超过 GitHub 单文件 100 MB 限制，未整包上传） | 原始文件夹名含中文描述（如 `W3975P437949豆袋驼`），入库后统一改为纯 SKU 目录名 |
+
+### 2026-12-17 新增批次（增量）
+
+SKU / 图片规模：KLM 66 变体（56 型号）/ 486 图；YS 119 变体（28 型号）/ 277 图；W3975 新增 49 图片目录 / 425 图；本批次合计 **1188 张图片、2 个 Excel**（约 3 MB）。
+
+| 项目 | 位置 | 说明 |
+|---|---|---|
+| 最新商品素材（KLM 压缩家具） | [`product-assets/2026-12-17-KLM压缩家具/`](product-assets/2026-12-17-KLM压缩家具/) | 486 张图片；KLM-SKU 中文命名目录（如 `KLM-YMMC01_毛毛虫单人位`），含 `卡拉米家具/` 子目录 |
+| 最新商品素材（园墅佳美） | [`product-assets/2026-12-17-园墅佳美/`](product-assets/2026-12-17-园墅佳美/) | 277 张图片；目录如 `YS01 毛毛虫`、`YS02 泰迪B款` |
+| 最新商品素材（W3975 新产品） | [`product-assets/2026-12-17-W3975新产品/`](product-assets/2026-12-17-W3975新产品/) | 425 张图片、49 个图片目录（如 `W3975P488879`）；**仅图片，未提供定价 Excel** |
+| 最新定价 Excel（KLM） | [`contents/KLM压缩家具_Shopify定价表_20261217.xlsx`](contents/KLM压缩家具_Shopify定价表_20261217.xlsx) | 572K；66 个价格变体 / 56 个唯一型号；无「渠道」「促销」「备注」列 |
+| 最新定价 Excel（园墅佳美） | [`contents/园墅佳美_Shopify定价表_20261217.xlsx`](contents/园墅佳美_Shopify定价表_20261217.xlsx) | 2.5M；119 个价格变体 / 28 个唯一型号，含「备注」列，无「渠道」「促销」列 |
+| 定价文档（已同步） | [`PRICING.md`](PRICING.md) | 两份表按原值逐行嵌入；原有 W3975/W5885 定价表保持不变 |
+
+### 本次新增 / 替换内容（2026-12-17 增量批次）
+
+- **新增定价 Excel（2 个）**：[`contents/KLM压缩家具_Shopify定价表_20261217.xlsx`](contents/KLM压缩家具_Shopify定价表_20261217.xlsx)、[`contents/园墅佳美_Shopify定价表_20261217.xlsx`](contents/园墅佳美_Shopify定价表_20261217.xlsx)。
+- **新增图片目录（3 个）**：[`product-assets/2026-12-17-KLM压缩家具/`](product-assets/2026-12-17-KLM压缩家具/)（486 张）、[`product-assets/2026-12-17-园墅佳美/`](product-assets/2026-12-17-园墅佳美/)（277 张）、[`product-assets/2026-12-17-W3975新产品/`](product-assets/2026-12-17-W3975新产品/)（425 张 / 49 目录）。
+- **新增 SKU 家族**：`KLM-*`（66 变体 / 56 型号）与 `YS-*`（119 变体 / 28 型号），价格按 [`PRICING.md`](PRICING.md) 中两份表原值同步。
+- **未覆盖、未改写**：既有 10 个 SKU 的 `product-assets/` 素材目录（[`product-assets/`](product-assets)）与 W3975/W5885 价格表均**未被覆盖或改写**；2026-10-24 的素材清单、定价源文件与口径内容保持不变。
+- **W3975 仅图片新增**：[`product-assets/2026-12-17-W3975新产品/`](product-assets/2026-12-17-W3975新产品/) 无定价 Excel；其中 **18 个在 [`PRICING.md`](PRICING.md) 中已有定价的 SKU 目录价格未变**，仅新增/刷新素材链接；其余 31 个无定价来源目录标记 待确认（无定价来源，未自行推算），详见 [`PRICING.md`](PRICING.md)。
+- **未自行推算**：未推算或补全任何价格、渠道、促销与备注信息。
 
 ### 本次素材清单（10 个 SKU / 67 张图片）
 
@@ -148,6 +171,11 @@ INQUIRY_FROM=Tessilo <quotes@your-verified-domain.com>
 1. `新款-双扶手贵妃` 工作表无「材质」列，该表 SKU 材质待确认。
 2. Excel 未标注价格生效日期，「价格版本日期」暂按文件提供日 2026-10-24 记录。
 3. 素材覆盖 10 / 84 个 SKU，其余 74 个 SKU 暂无素材。
+4. [`contents/KLM压缩家具_Shopify定价表_20261217.xlsx`](contents/KLM压缩家具_Shopify定价表_20261217.xlsx) 无「备注」「渠道」「促销」字段；渠道仅见封面（美国 Shopify DTC 零售，出厂价 CNY 不含税 → 零售价 USD），促销仅为「.99 魅力定价」定价方式、无独立促销字段 → 待确认。
+5. [`contents/园墅佳美_Shopify定价表_20261217.xlsx`](contents/园墅佳美_Shopify定价表_20261217.xlsx) 含「备注」但无独立「渠道」「促销」字段 → 待确认。
+6. 两份 2026-12-17 源文件均未标注价格生效日期，仅按 Excel 提供日记录 → 待确认。
+7. [`product-assets/2026-12-17-W3975新产品/`](product-assets/2026-12-17-W3975新产品/) 中 31 个图片目录无定价来源 → 待确认（未自行推算）；其中 `W3975P455221海景`、`W3975P548700蓝`、`W3975S00217 （玖麦）`、`W3975新产品推荐表-L型沙发1` 为变体／文件夹标签、非干净 SKU。
+8. KLM 实际唯一型号 56 个，封面文字称「源表50个型号」；YS 119 个价格变体与封面一致 → KLM 口径差异待确认。
 
 ### 后续维护要求
 
@@ -157,3 +185,5 @@ INQUIRY_FROM=Tessilo <quotes@your-verified-domain.com>
 4. 以原始 Excel 为唯一标准；更新定价时同步 `PRICING.md`、`contents/PRICING_20261024.csv`、精简版 xlsx，保证数值一致（在线副本可按需保留或删除）。90 MB 原始表已入库，后续如需减小仓库体积可考虑 Git LFS。
 5. 每次更新后核验 SKU 数量、价格数值、素材链接三项一致再提交。
 6. 站点前台保持 B2B 询价模式，不公开 MSRP 与成本。
+7. 新增的 [`contents/KLM压缩家具_Shopify定价表_20261217.xlsx`](contents/KLM压缩家具_Shopify定价表_20261217.xlsx) 与 [`contents/园墅佳美_Shopify定价表_20261217.xlsx`](contents/园墅佳美_Shopify定价表_20261217.xlsx) 分别为 KLM-* / YS-* 家族的价格来源；调价先改对应 Excel 再同步 `PRICING.md`，源表缺失的渠道／促销／备注字段一律保留待确认，不得推算。
+8. [`product-assets/2026-12-17-KLM压缩家具/`](product-assets/2026-12-17-KLM压缩家具/)、[`product-assets/2026-12-17-园墅佳美/`](product-assets/2026-12-17-园墅佳美/)、[`product-assets/2026-12-17-W3975新产品/`](product-assets/2026-12-17-W3975新产品/) 按批次独立维护；W3975 仅有图片、无定价 Excel 的目录不得自行补价，已有定价 SKU 仅更新素材时注明「价格未变」。
